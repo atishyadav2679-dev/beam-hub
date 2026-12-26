@@ -1,0 +1,28 @@
+{
+  "name": "Beam Hub — Interest-Aware Content Relay",
+  "short_name": "Beam Hub",
+  "description": "Zero-backend, smartphone-first sci-fi web app for beaming tagged links, videos, products, and media to matching devices.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05070a",
+  "theme_color": "#05070a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": {
+      "title": "shared_title",
+      "text": "shared_text",
+      "url": "shared_url"
+    }
+  }
+}
